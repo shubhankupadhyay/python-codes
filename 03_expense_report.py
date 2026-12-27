@@ -9,6 +9,9 @@ expenses = [
     {"item": "Pizza", "category": "Food", "amount": 450},
     {"item": "Movie", "category": "Fun", "amount": 300},
 ]
+expenses.append({"item": "Concert Ticket", "category": "Entertainment", "amount": 800}) 
+expenses.append({"item": "Coffee", "category": "Food", "amount": 150})  
+
 
 total = 0
 by_category = {}
@@ -30,6 +33,5 @@ for category, amount in by_category.items():
 # YOUR TURN
 # 1. Add two expenses of your own, one in a new category.
 # 2. Print the single most expensive item.
-expenses.append({"item": "Concert Ticket", "category": "Entertainment", "amount": 800}) 
 max_expen= max(expenses, key=lambda x: x["amount"])
 print(f"Most expensive item: {max_expen['item']} - ${max_expen['amount']}")
